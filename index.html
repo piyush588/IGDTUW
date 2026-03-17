@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capricorn | Celestial Ambition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.69/build/spline-viewer.js"></script>
+  </head>
+  <body>
+    <!-- 3D Environment (Spline) -->
+    <spline-viewer id="spline-bg" url="https://prod.spline.design/YxjC0My4lyNag0zR/scene.splinecode"></spline-viewer>
+
+    <!-- Intro Sequence Overlay -->
+    <div id="intro-sequence" class="screen">
+      <div class="intro-content">
+        <h1 class="capricorn-title hidden">CAPRICORN</h1>
+        <p class="capricorn-subtitle hidden">Celestial Ambition</p>
+      </div>
+    </div>
+
+    <!-- Main UI Layer -->
+    <div id="ui-layer" class="screen">
+      
+      <!-- Navigation Menu (Landing Page) -->
+      <nav id="main-nav" class="flex-center">
+        <div id="hero-content">
+          <h1 class="hero-title">Climbing Beyond Limits</h1>
+          <p class="hero-subtitle">I design experiences where logic meets emotion grounded like earth, limitless like the cosmos.</p>
+          <div class="hero-intro">
+            <p>I’m a Capricorn, a builder at heart.</p>
+            <p>From code to creativity, I craft digital experiences that don’t just look good they feel alive.</p>
+          </div>
+        </div>
+
+        <div class="cards-container">
+          <div class="element-card" data-target="fire">
+            <div class="card-inner">
+              <h2>Fire</h2>
+              <p>Passion & Drive</p>
+            </div>
+          </div>
+          
+          <div class="element-card" data-target="water">
+            <div class="card-inner">
+              <h2>Water</h2>
+              <p>Fluid Creativity</p>
+            </div>
+          </div>
+
+          <div class="element-card" data-target="air">
+            <div class="card-inner">
+              <h2>Air</h2>
+              <p>Mind & Ideas</p>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Content Pages -->
+      <section id="page-fire" class="content-page hidden page-fire">
+        <button class="btn-back">← Back to Cosmos</button>
+        <div class="content-wrapper">
+          <h1 class="page-title">Flames of Ambition</h1>
+          <p class="page-text">Forged in the heart of stars, driven by an unyielding desire to climb the highest peaks. Here lies the energy, the achievements, the unquenchable fire of Capricorn.</p>
+        </div>
+      </section>
+
+      <section id="page-water" class="content-page hidden page-water">
+        <button class="btn-back">← Back to Cosmos</button>
+        <div id="unicorn-water-container"></div>
+        <div class="content-wrapper">
+          <h1 class="page-title">Depths of Creativity</h1>
+          <p class="page-text">A calm surface masking deep, powerful currents. Fluidity in thought and rigorous structure in execution. The creative projects that flow endlessly.</p>
+        </div>
+      </section>
+
+      <section id="page-air" class="content-page hidden page-air">
+        <button class="btn-back">← Back to Cosmos</button>
+        <div class="content-wrapper">
+          <h1 class="page-title">Winds of Thought</h1>
+          <p class="page-text">Strategic, high-altitude perspectives. In the thin air of the mountaintop, ideas crystallize into vision. About the mind behind the ambition.</p>
+        </div>
+      </section>
+
+      <button id="btn-contact">Contact Us</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
